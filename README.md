@@ -1,4 +1,4 @@
-# Sachin Pandey Store - E-Commerce Web Application
+git commit -m "first commit"# Sachin Pandey Store - E-Commerce Web Application
 
 A full-stack e-commerce application built with React and Node.js, featuring a sleek glassmorphism design. This project showcases modern web development practices with a beautiful, responsive user interface.
 
